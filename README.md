@@ -1,5 +1,7 @@
 # Studio de publication
 
+**Une seule interface pour publier sur 6 réseaux sociaux.**
+
 Outil personnel pour préparer, programmer et suivre des publications sur **YouTube, Instagram,
 Facebook (Pages), LinkedIn, X et TikTok**, depuis une interface web ou depuis **Claude Code** (serveur MCP).
 Il tourne en local avec Docker Desktop et peut ensuite être déplacé sur un VPS.
@@ -106,3 +108,7 @@ lint, types, tests, build et le parcours E2E sur le stack Docker.
 | [DECISION_LOG.md](DECISION_LOG.md) | Choix techniques argumentés |
 | [CHANGELOG.md](CHANGELOG.md) | Historique des versions |
 | [CLAUDE.md](CLAUDE.md) | Architecture, commandes et conventions (pour Claude Code) |
+
+## Licence
+
+© 2026 Djouaka Kelefack Lionel (Kelenix). Tous droits réservés, voir [LICENSE](LICENSE).
